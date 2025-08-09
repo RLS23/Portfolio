@@ -1,0 +1,33 @@
+[
+    {
+        "title": "High-Rise Structural Design",
+        "description": "Full structural analysis and design of a 40-storey residential tower, optimized for seismic safety and material efficiency.",
+        "image": "assets/project1.jpg",
+        "video": "https://www.youtube.com/embed/SAMPLE",
+        "software": [
+            "ETABS",
+            "SAFE",
+            "MIDAS Gen"
+        ]
+    },
+    {
+        "title": "Bridge Load Testing",
+        "description": "Load testing and finite element analysis of a 200m span cable-stayed bridge.",
+        "image": "assets/project2.jpg",
+        "video": "",
+        "software": [
+            "SAP2000",
+            "MIDAS Civil"
+        ]
+    },
+    {
+        "title": "Industrial Warehouse",
+        "description": "Steel structure design for a heavy equipment warehouse with crane beam system.",
+        "image": "assets/project3.jpg",
+        "video": "",
+        "software": [
+            "STAAD Pro",
+            "Tekla Structures"
+        ]
+    }
+]
